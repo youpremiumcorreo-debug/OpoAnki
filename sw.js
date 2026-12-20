@@ -1,5 +1,5 @@
 'use strict';
-const CACHE='oposiciones-app-v3';
+const CACHE='oposiciones-app-v4';
 const HOME=new URL('./index.html',self.location.href).href;
 const MANIFEST=new URL('./manifest.json',self.location.href).href;
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll([HOME,MANIFEST])).then(()=>self.skipWaiting())));
