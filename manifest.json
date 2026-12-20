@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Oposiciones",
-  "short_name": "Oposiciones",
+  "name": "OpoAnki",
+  "short_name": "OpoAnki",
   "description": "Tarjetas de estudio y repetición espaciada",
   "lang": "es",
   "start_url": "./index.html",
